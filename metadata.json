@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Job Portal",
+  "description": "An ultra-fast, minimalist job aggregator platform for Pakistan featuring automated scraping, AI parsing, Resume Builder, and elite SEO architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
